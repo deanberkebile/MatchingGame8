@@ -1,0 +1,5 @@
+{
+  "name": "animal-matching-game",
+  "version": "1.0.0",
+  "description": "A fun animal matching game served via Docker + nginx"
+}
